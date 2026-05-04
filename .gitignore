@@ -1,0 +1,4 @@
+
+# --- agentic-chessengine ignore (auto-added) ---
+.bundle/
+vendor/
